@@ -21,7 +21,7 @@ leg_role: code
 source_repository: opensoft/openXmind-code
 submodule_path: "code"
 
-commit: "48fd3c6981719362350bed107e02ef1be327024b"
+commit: "2593d4dceb058892807e5ca0cf9b3230861bed6c"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "8f78f6d96ed159a05d4a8b5565dd864b99c832965fe50cd7b21a932885f40067"
+  tree_sha256: "1a32af2a4d722d167aba13dec888ab3f43382b403370854f6dee8827d25742c4"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"
