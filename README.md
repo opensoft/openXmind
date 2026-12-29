@@ -9,6 +9,22 @@ Scaffolded from [opensoft/openRepoShape](https://github.com/opensoft/openRepoSha
 at `472b3914883bd11bbff3a3ff3efa3125e36191e8`. Elected by Brett Heap on 2026-12-27, against
 `openxFactory docs/project-repo-schema.md`.
 
+## Plan a review
+
+[Feature 001](spec/specs/001-review-planning/spec.md) derives the
+required reviewer seats from a host-selected council and observed
+facts. Its intent tracker explains when to poll, retry, reconcile,
+refuse or stop. Both run locally and leave authority with the host.
+
+After the recursive checkout below, run `make validate` and follow the
+[installation guide](code/README.md) in a fresh Python 3.12 environment.
+Run `openxmind --example` to see a roster, the conditions that determined
+it and a decision trace. Use `openxmind --sample-input` for editable JSON.
+
+The assembly workflow tests the installed wheel outside the checkout.
+It requires no factory, reviewer or provider connection. The
+[source inventory](code/provenance.json) records the public origins.
+
 ## Get started
 
 ```sh
